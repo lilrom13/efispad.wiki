@@ -14,14 +14,21 @@
 
 ---
 
-## 2. Download or Clone
+## 2. Download a Release or Clone
+
+### Option A — Pre-built Release (Recommended)
+Download the latest package from **[GitHub Releases](https://github.com/lilrom13/efispad/releases)**:
+- **Windows standalone (`efispad-v*-windows-x64.zip`)**: No Python required — extract and double-click **`efispad.exe`** *(editable `panel.json` and `panels/` live right next to the `.exe`; click "More info → Run anyway" if Windows SmartScreen prompts on an unsigned binary)*.
+- **Portable cross-platform (`efispad-v*-portable.zip`)**: Works on Windows (`start.bat`), macOS (`start.command`), and Linux (`start.sh`) with Python 3.8+.
+
+### Option B — Clone from Source (or `pip install`)
 
 ```powershell
 git clone https://github.com/lilrom13/efispad.git
 cd efispad
 ```
 
-Or click **Code → Download ZIP** on GitHub and extract it anywhere on your X-Plane PC.
+You can also install the `efispad` command globally with `pip install .`.
 
 ---
 

@@ -18,9 +18,10 @@
 
 ## Included Panels
 
-Out of the box, **efispad** ships with four ready-to-fly cockpit configurations that appear automatically in the interactive **Panel Selector**:
+Out of the box, **efispad** ships with five ready-to-fly cockpit configurations that appear automatically in the interactive **Panel Selector**:
 
 - **`panels/glass_avionics.json`** — Dual EFIS Attitude (PFD) & HSI, **XP-250** integrated NAV/COM transceiver, **XP-500** AFCS autopilot mode controller, digital Engine & Systems Monitor (EIS), digital Flaps & Pitch Trim, and Switch Panel.
+- **`panels/camera_deck.json`** — Programmable Stream Deck-style **Camera Deck** with 18 custom aviation view icons (`Cockpit`, `Chase`, `Circle`, `Left/Right 90°`, `Wing`, `Tower`, `Runway`, `HUD`, `Free Cam`, Quick Looks `0`–`19`), hold-to-save `MEM` mode, and on-device Key Programmer.
 - **`panels/digital_panel.json`** — 100% digital glass cockpit with dual EFIS PFD & HSI, digital EIS, digital Flaps/Trim, classic autopilot bar, selectors, COM/NAV stack, and switches.
 - **`panels/efis_panel.json`** — Hybrid retrofit combining dual EFIS PFD & HSI with classic tachometer, flaps indicator, selectors, radios, and switches.
 - **`panel.json`** (and Python equivalent `panels/cessna172.py`) — Classic six-pack steam-gauge layout with autopilot bar, selectors, dual COM/NAV stack, and switches.

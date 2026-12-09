@@ -55,6 +55,16 @@ All button components inherit from `Button` and support:
 
 ---
 
+## Programmable Camera & Stream Deck Controls
+
+| Component (`aliases`) | Description & Key Options |
+|---|---|
+| **`camera_deck`** (`stream_deck`, `view_deck`) | Programmable Stream Deck-style Camera Controller housing with live active-view status (`sim/graphics/view/view_type`), `MEM SAVE` toggle, and on-device **Key Programmer** (`localStorage` persisted). Options: `label`, `columns` (`1..8`, default `5`), `keys` (list of `preset`, `slot`, or custom key dicts), `programmable` (`true`), `show_mem_toggle` (`true`). |
+| **`deck_button`** (`stream_key`, `camera_button`, `icon_button`) | Standalone backlit Stream Deck LCD icon tile. Supports `"preset"` (`cockpit`, `default_view`, `hud`, `forward_clear`, `side_left`, `side_right`, `down`, `chase`, `circle`, `ride_along`, `tower`, `runway`, `spot`, `still_spot`, `free`, `zoom_in`, `zoom_out`) or custom `label`, `sublabel`, `badge`, `icon` (18 built-in aviation SVG icons or emoji), `color`, `command`, `hold_command`, `state`, `when`, `group`. |
+| **`quick_look`** (`quick_look_button`, `camera_slot`) | Bound to X-Plane Quick Look slot `0..19`: **tap** recalls `sim/view/quick_look_<slot>`, **long-press (650 ms)** saves current camera via `sim/view/quick_look_<slot>_mem`. Options: `slot`, `label`, `icon`, `color`, `sublabel`, `badge`. |
+
+---
+
 ## Knobs, Classic Radios & Layout
 
 | Component | Description & Key Options |
