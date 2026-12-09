@@ -10,6 +10,7 @@
 |---|---|
 | **[Installation & Setup](Installation-and-Setup)** | Requirements, X-Plane 12 network settings, Windows/macOS firewall setup, CLI flags, and iPad fullscreen Home Screen setup. |
 | **[Customizing Panels](Customizing-Panels)** | Creating and editing cockpit layouts in `panel.json` or Python, grid rows/sections, spans, magnification, hot-reload, and `--check` validation. |
+| **[Designing Your Own Instrument](Designing-Your-Own-Instrument)** | Step-by-step instrument designer's handbook: JSON dials, Python `DialGauge`, custom SVG `BaseGauge` instruments, glass EFIS displays, color palette, and 45 Hz animation helpers. |
 | **[Creating Custom Components](Creating-Custom-Components)** | Extending `DialGauge` or `Button` in pure Python (zero JS), or building full self-contained JS + CSS graphical instruments. |
 | **[Component Reference](Component-Reference)** | Complete catalog of every built-in `"component"` key, options, aliases, and ready-to-paste JSON examples. |
 | **[Architecture & Troubleshooting](Architecture-and-Troubleshooting)** | 45 Hz UDP `RREF` + WebSocket + compact SSE pipeline, security model, and troubleshooting common issues. |

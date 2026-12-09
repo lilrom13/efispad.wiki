@@ -268,7 +268,7 @@ import { TransponderUnit } from './transponder/transponder.js';
 
 - **Dirty-only updates work automatically**: `GraphicalComponent.subscribedDatarefs()` reads every dataref in `spec.datarefs` (as well as `dataref`, `secondary`, `state`, `active_dataref`, `standby_dataref`), so `PanelApp` only calls `update()` when one of your component's datarefs actually changed.
 - **Avoid redundant DOM writes**: Always use `setText(node, str)` and `setAttr(node, attr, val)` from `js/core/dom.js` inside `update()`.
-- **Continuous needles / tapes**: Use `animator.bind(fn)` from `js/core/animator.js` for adaptive `dt`-scaled interpolation that matches the live 45 Hz stream rate without adding lag.
+- **Continuous needles / tapes**: Use `animator.rotator(node, cx, cy)` or `animator.damper(applyFn)` from `js/core/animator.js` for adaptive `dt`-scaled interpolation that matches the live 45 Hz stream rate without adding lag. See **[Designing Your Own Instrument](Designing-Your-Own-Instrument)** for complete SVG & EFIS walkthroughs.
 - **Interactive knobs on zoomable components**: If your component sets `default_zoomable = True` AND has custom draggable controls (not `<button>`), add their CSS class to the ignore list in `GraphicalComponent._bindZoom()` inside `xpanel/web/static/js/core/component.js`.
 - **Add tests**: Add Python validation/roundtrip tests in `tests/test_components.py` and verify your CSS asset in `tests/test_server.py`, then run:
   ```powershell
